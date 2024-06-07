@@ -155,6 +155,8 @@ Status Effects:
 > It's not _if you get speed, then you won't get slowness_.
 > 
 > This means you could get both speed and slowness (or neither).
+> 
+> For exact values, see [Gubby Murger Probabilities](https://github.com/JJplayz565/Murgers/wiki/Gubby-Murger-Probabilities)
 
 Technical:
 - Always Edible
