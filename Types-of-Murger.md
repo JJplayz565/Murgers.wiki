@@ -145,7 +145,7 @@ General:
 Status Effects:
 - Speed IV (5 seconds)
     - 80% chance
-- Slowness III (10 seconds)
+- Slowness III (5 seconds)
     - 20% chance
 
 > **NOTE:**
