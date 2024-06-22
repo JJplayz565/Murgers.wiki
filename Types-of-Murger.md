@@ -1,5 +1,9 @@
 # Murgers
 
+> **NOTE**
+> 
+> The Golden Meefmurger's and Golden Beat-Free Murger's textures have **not** been updated to v1.1.2 textures
+
 ## Meefmurgers
 
 Primary Murger number 1
