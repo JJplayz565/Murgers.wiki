@@ -13,8 +13,8 @@ Primary Murger number 1
 #### Stats
 
 General:
-- Nutrition = 8
-- Saturation ≈ 9
+- Nutrition = 10
+- Saturation ≈ 11
 
 ### Golden Meefmurger
 
@@ -25,8 +25,8 @@ General:
 #### Stats
 
 General:
-- Nutrition = 10
-- Saturation ≈ 11
+- Nutrition = 12
+- Saturation ≈ 13.5
 
 Status Effects:
 - Resistance I (30 seconds)
@@ -43,8 +43,8 @@ Technical:
 #### Stats
 
 General:
-- Nutrition = 12
-- Saturation ≈ 14
+- Nutrition = 14
+- Saturation ≈ 16
 
 Status Effects:
 - Resistance III (40 seconds)
@@ -67,8 +67,8 @@ Primary Murger number 2
 #### Stats
 
 General:
-- Nutrition = 8
-- Saturation ≈ 9
+- Nutrition = 10
+- Saturation ≈ 11
 
 ### Golden Beat-Free Murger
 
@@ -79,8 +79,8 @@ General:
 #### Stats
 
 General:
-- Nutrition = 10
-- Saturation ≈ 11
+- Nutrition = 12
+- Saturation ≈ 13.5
 
 Status Effects:
 - Speed II (40 seconds)
@@ -97,8 +97,8 @@ Technical:
 #### Stats
 
 General:
-- Nutrition = 12
-- Saturation ≈ 14
+- Nutrition = 14
+- Saturation ≈ 16
 
 Status Effects:
 - Speed II (90 seconds)
