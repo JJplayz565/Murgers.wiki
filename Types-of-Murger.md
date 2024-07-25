@@ -1,6 +1,6 @@
 # Murgers
 
-> **NOTE**
+> **NOTE:**
 > 
 > The Golden Meefmurger's and Golden Beat-Free Murger's textures have **not** been updated to v1.1.2 textures
 
@@ -113,6 +113,31 @@ Technical:
 - Always Edible
 - Fireproof
 
+## Super Murger
+
+A continuation of both the Meefmurgers and the Beat-Free Murgers.
+
+#### Recipe
+
+![super_murger](https://github.com/user-attachments/assets/50db9cb4-4c71-4692-a40c-d4ae680a1faa)
+
+#### Stats
+
+General:
+- Nutrition = 20
+- Saturation ≈ 22.5
+
+Status Effects:
+- Resistance III (60 seconds)
+- Speed III (90 seconds)
+- Absorption III (90 seconds)
+- Strength II (90 seconds)
+- Regeneration III (30 seconds)
+
+Technical:
+- Always Edible
+- Fireproof
+
 ## Secondary Murgers
 
 ### Mite-Sized Murger
@@ -161,6 +186,28 @@ Status Effects:
 > This means you could get both speed and slowness (or neither).
 > 
 > For exact values, see [Gubby Murger Probabilities](https://github.com/JJplayz565/Murgers/wiki/Gubby-Murger-Probabilities)
+
+Technical:
+- Always Edible
+
+### Belted Gubby Murger
+
+#### Recipe
+
+![belted_gubbymurger](https://github.com/user-attachments/assets/d4168dea-395d-4223-b194-f1d15b3745ea)
+
+Can also be done in a Smoker
+
+#### Stats
+
+General:
+- Nutrition = 2
+- Saturation ≈ 1
+
+Status Effects:
+- Oozing (20 minutes)
+- Nausea (10 seconds)
+    - 50% chance
 
 Technical:
 - Always Edible
